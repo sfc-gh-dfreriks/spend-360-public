@@ -1,6 +1,6 @@
-# SAP BDC Spend 360 — Public (anonymous) build
+# SAP BDC Spend — Public (anonymous) build
 
-A static, no-login public build of the SAP BDC Spend 360 dashboard, deployed to
+A static, no-login public build of the SAP BDC Spend dashboard, deployed to
 GitHub Pages. Dashboards render from a **point-in-time data snapshot** (no Snowflake
 connection, no credentials in the browser). Free-text Ask Cortex questions call a
 separate serverless Cortex agent when configured. The app opens on the Executive Dashboard.
@@ -9,7 +9,7 @@ separate serverless Cortex agent when configured. The app opens on the Executive
 
 - **Dashboards:** built with `VITE_STATIC=1`. The client reads pre-baked JSON in
   `public/data/*.json` instead of a live `/api`.
-- **Filter combinations:** Spend 360 filters on **categories (15)** and
+- **Filter combinations:** Spend filters on **categories (15)** and
   **companies (3)**. A full power set is infeasible, so the snapshot bakes companies as
   a full power set × categories {all + each single category} (128 combos). Company
   filtering is always exact; single-category and all-category views are exact; selecting
@@ -40,6 +40,6 @@ python3 -m http.server -d dist    # preview
 ## Deploy
 
 Push to `main` → `.github/workflows/deploy.yml` builds with
-`BASE_PATH=/spend-360-public/` and publishes `dist/` to GitHub Pages.
+`BASE_PATH=/sap-bdc-spend-public/` and publishes `dist/` to GitHub Pages.
 
 No secrets are stored in this repo. It contains only synthetic SAP demo data.

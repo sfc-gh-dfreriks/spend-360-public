@@ -28,7 +28,7 @@ jobs:
         run: npx vite build
         env:
           VITE_STATIC: "1"
-          BASE_PATH: "/spend-360-public/"
+          BASE_PATH: "/sap-bdc-spend-public/"
           VITE_AGENT_URL: ${{ vars.AGENT_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
